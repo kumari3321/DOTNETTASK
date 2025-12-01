@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "ogEMdqudG0qdrvcID0Bybcxlf2blqbzKudDDQ+XvJ8U=",
+  "Source": "DotNetTask",
+  "BasePath": "_content/DotNetTask",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}
